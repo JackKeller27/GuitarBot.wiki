@@ -12,3 +12,4 @@
 
 ### General Items
 - Any unused files and directories should be removed from the repository to prevent confusion and improve organization.
+- Add Python Docstrings to code in order to better document classes and functions (this especially pertains to the UI directory).
