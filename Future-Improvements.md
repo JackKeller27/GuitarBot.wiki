@@ -11,4 +11,4 @@
 - Allowing the GuitarBot to play picking patterns (this may include modifying the UI to allow the user to specify this, maybe a separate "tabs" page). Alternatively, the picking could be based on user-selected strum patterns or up to the GuitarBot to improvise.
 
 ### General Items
-- Any unused files or directories should be removed from the repository to prevent confusion and improve organization.
+- Any unused files and directories should be removed from the repository to prevent confusion and improve organization.
