@@ -1,10 +1,10 @@
-### Possible improvements for the GuitarBot UI include:
+### UI Improvements
 - Supporting more time signatures (6/8, 2/2, etc).
 - Building chords on-the-spot using music theory rules instead of from "Chords - Chords.csv" file.
   - After this is implemented, the midi preview code should utilize this algorithm instead of referencing "UI/chords/chords_dict.py".
 - Supporting muted strumming ("x" strum input).
 
-### Possible improvements for the robot itself (hardware) include:
+### Robot (Hardware) Improvements
 - Adding the right arm for strumming.
 - Supporting muted strumming.
 - Enabling the GuitarBot to only strum specific notes (i.e. top 4 strings, bottom 3 strings, etc).  
