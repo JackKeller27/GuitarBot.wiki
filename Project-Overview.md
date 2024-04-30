@@ -4,3 +4,8 @@ The GuitarBot project seeks to create a robot plays the guitar in a musical, exp
 The GuitarBot can serve as a practice tool for guitar players, accompaniment for singer-songwriters, or even provide handicapped people with a physical means to interact with a guitar and create music.
 
 ### Project Structure
+#### Overview
+The project is divided into two main components: hardware, which consists of the pressing/sliding motors, strumming arm, and the motor controller, and software, which includes the user interface and code to send commands to the robot controller. Of course, there is also the guitar itself, along with the guitar stand. On the user facing side, all code is written in Python. The robot controller is programmed in Arduino code (C++).
+
+#### User Interface
+The GuitarBot UI is programmed in Python and utilizes Tkinter, which is Python's default GUI library. The UI follows the Model-View-Controller (MVC) design pattern, which is a popular framework for designing user-facing applications. For background on the MVC design pattern, follow this [link](https://www.codecademy.com/article/mvc). Additionally, while building our UI, we drew heavy inspiration from this specific [tutorial](https://nazmul-ahsan.medium.com/how-to-organize-multi-frame-tkinter-application-with-mvc-pattern-79247efbb02b).  
