@@ -1,7 +1,7 @@
 Descriptions of all the relevant files and directories in the project are below.
 
 #### Root Directory
-<img width="198" alt="Project directory tree" src="https://github.com/JackKeller27/GuitarBot/assets/92999911/93019772-0c27-442a-bfbf-aff9fad0c8d1">
+<img width="200" alt="Project directory" src="https://github.com/JackKeller27/GuitarBot/assets/92999911/6ea07b62-f545-4088-a6d6-9ef1677e66fb">
 
 `/environment/`: Python environment configuration files. Contains `environment.yml` which can be used to build a Conda environment for the project (see `README.md` for instructions) along with screenshots of the environment configuration process in VSCode.
 
@@ -10,6 +10,8 @@ Descriptions of all the relevant files and directories in the project are below.
 `/arm_list_receiver.py`: receives the UDP messages sent from the UI when the user clicks the "Send" button, parses the user's input data into instructions (trajectories) for the robot controller, and forwards the parsed data to the robot controller. This script should be running in the background while the UI is running in order to successfully receive the UI messages.
 
 `/Chords - Chords.csv`: chord library which contains the name, type, inversion number, and fretting positions for each chord.
+
+`/Alternate_Chords.csv`: alternate chord library which contains the name, type, inversion number, and fretting positions for each chord. Alternate chords are optimized for specific demos.
 
 `/GuitarBotUDP.py`: contains functions to send UDP messages containing movement instructions to the left and right arms.
 
