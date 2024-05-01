@@ -1,7 +1,7 @@
 ### General Items
 - Remove unused files and directories from the repository to prevent confusion and improve organization.
 - Add Python Docstrings to code in order to better document classes and functions (this especially pertains to the UI directory).
-- Create a shell script which opens the UI (runs main.py) and runs the receiver script (arm_list_receiver.py) automatically.
+- Write a shell script which opens the UI (runs main.py) and runs the receiver script (arm_list_receiver.py) automatically.
 
 ### UI Items
 - Add repeat icon above sections in the song builder to allow the user to easily repeat or loop a section. 
